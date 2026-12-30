@@ -1,0 +1,6 @@
+{
+  "name": "Mini Recap",
+  "description": "Upload a short video or paste a direct video link to create a natural Burmese recap script and downloadable .srt subtitles.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
